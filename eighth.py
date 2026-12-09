@@ -19,3 +19,4 @@ def test_bin_to_dec():
 
 print(bin_to_dec("10011101"))
 print(bin_to_dec(101))
+
