@@ -1,6 +1,7 @@
 def dec_to_bin(cislo):
-   cislo = int(cislo) 
-  return bin(cislo)[2:]
+    cislo = int(cislo)
+    return bin(cislo)[2:]
+
 
 def test_bin_to_dec():
     assert dec_to_bin("0") == "0"
